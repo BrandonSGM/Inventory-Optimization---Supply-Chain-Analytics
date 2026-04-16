@@ -104,3 +104,22 @@ These metrics serve as the foundation for advanced calculations such as inventor
 
 Dado que el inventario es un snapshot temporal, implementé medidas que capturan el valor en la última fecha disponible en el contexto de análisis, evitando la sobreestimación causada por la agregación histórica.
 
+## Advance Metrics 
+
+Inventory Turnover
+Cuántas veces vendes tu inventario en un periodo
+
+Days of Inventory (DOH)
+Cuántos días puedes operar con el inventario actual
+
+Inventory to Sales Ratio
+
+El inventory turnover global de 2.14 indica que el inventario se renovó aproximadamente dos veces durante el periodo de análisis de seis meses, lo que equivale a una baja rotación mensual.
+
+El DOH de 170 días refuerza este hallazgo, mostrando que la empresa puede operar cerca de 5.6 meses con el inventario actual, evidenciando un exceso de stock y capital inmovilizado.
+
+A nivel de producto, se identifican ítems con turnover menor a 1 y altos niveles de inventario, lo que indica slow-moving o dead stock, representando oportunidades claras de optimización mediante reducción de compras o estrategias de liquidación.
+
+Por otro lado, existen productos con alta rotación y bajo nivel de stock, lo que sugiere riesgo de quiebre y potencial pérdida de ingresos, siendo candidatos prioritarios para reposición.
+
+Finalmente, aunque el inventory-to-sales ratio de 0.33 no sugiere un exceso crítico en términos absolutos, su combinación con un alto DOH indica ineficiencia en la gestión del inventario más que un problema de volumen total.
